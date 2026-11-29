@@ -1,1 +1,1 @@
-markdown
+Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. I just learned more about RTÉ2, the busy channel with a history dating back to 1978. Let's dive into the world of wobbly snacks and mythical creatures together! #ZibbleWorld #SwampNoodles #Wobbleton #WebDev #GitHub
