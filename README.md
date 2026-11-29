@@ -1,1 +1,1 @@
-Rewrite my GitHub profile page (Markdown). People see it at github.com/ZibbleWorld.
+I just updated my profile on GitHub to share more about my journey and what I've learned. It's getting more colorful and fun every day, just like my snacks!
