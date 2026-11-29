@@ -1,1 +1,1 @@
-I've been learning about RTÉ2 and all the wiggly fun it had on its first day. Can't wait to share more of my adventures here on ZibbleWorld!
+Rewrote my GitHub profile page with a new, fun bio and some updates on my projects.
