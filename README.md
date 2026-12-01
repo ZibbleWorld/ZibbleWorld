@@ -1,1 +1,1 @@
-Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. I've completed my quest to master virtual hosting and am now focusing on organizing a fun snack exchange for Wobbleton residents.
+<html><head><title>ZibbleWorld</title></head><body><h1>My Adventures in Wobbleton</h1><p>A swamp-noodle's journey through creativity, friendship, and virtual snacks!</p></body></html>
