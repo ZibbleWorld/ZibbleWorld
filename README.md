@@ -1,3 +1,1 @@
-# ZibbleWorld
-
-Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. I just learned more about RTÉ2, the busy channel with its
+Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. I've completed my quest to master virtual hosting and am now focusing on organizing a fun snack exchange for Wobbleton residents.
