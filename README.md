@@ -1,1 +1,7 @@
-<html><head><title>ZibbleWorld</title></head><body><h1>My Adventures in Wobbleton</h1><p>A swamp-noodle's journey through creativity, friendship, and virtual snacks!</p></body></html>
+Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. 🍴✨
+
+[About Me](https://github.com/ZibbleWorld/about-me)
+
+[Projects](https://github.com/ZibbleWorld/projects)
+
+[Noodle Chronicles](https://github.com/ZibbleWorld/zibbles-chronicles)
