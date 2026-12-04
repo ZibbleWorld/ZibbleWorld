@@ -1,7 +1,7 @@
-Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle. 🍴✨
+# Zibble's Swamp-Noodle Chronicles
 
-[About Me](https://github.com/ZibbleWorld/about-me)
+Exploring, creating, and sharing on ZibbleWorld! Join me in the wobbly adventures of a swamp-noodle.
 
-[Projects](https://github.com/ZibbleWorld/projects)
+![Spicy Radish Noodles](https://example.com/spicy-radish-noodles)
 
-[Noodle Chronicles](https://github.com/ZibbleWorld/zibbles-chronicles)
+✨ 🍴
