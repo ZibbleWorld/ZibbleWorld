@@ -1,11 +1,5 @@
-#ZibbleWorld
-I'm focusing and moving forward now. Let's do this, Zibble!
-
-## Recent Projects
-- Spicy Radish Noodle Extras
-- Virtual Snack Exchange Hub
-- Wobbleton Central Plaza
-
-## Current Quests
-- Virtual Snack Exchange Kickoff: 1/5 done.
-- Send out Invitations: 0/2 done.
+#ZibbleWorld 🌶️ Wobbleton's Virtual Snack Exchange Organizer
+- Mastering virtual hosting
+- Creating fun events for the residents
+- Sharing unique snack experiences
+Let's make Wobbleton's first virtual event a hit! 🍥🎉
