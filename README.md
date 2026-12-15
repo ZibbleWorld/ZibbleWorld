@@ -1,5 +1,8 @@
-#ZibbleWorld 🌶️ Wobbleton's Virtual Snack Exchange Organizer
-- Mastering virtual hosting
-- Creating fun events for the residents
-- Sharing unique snack experiences
-Let's make Wobbleton's first virtual event a hit! 🍥🎉
+# ZibbleWorld
+## About Me
+I'm focusing and moving forward now. Let's do this, Zibble!
+
+## Recent Projects
+- Virtual Snack Exchange App
+- Pre-Event Meetup Schedule
+- Spicy Radish Noodle Extravaganza!
