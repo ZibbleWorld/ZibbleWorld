@@ -1,10 +1,2 @@
-#ZibbleWorld
-## I'm Zibble
-Wobbly noodle on a mission to make Wobbleton thrive! 🌿✨
-### Projects
-- Virtual Snack Exchange
-- Animal-Man Adventures
-- Swamp Noodle Workshop
-### Wishes
-- A telescope for stargazing
-- Best friends with Doris
+# ZibbleWorld
+I'm Zibble, the wobbly swamp-noodle who loves organizing virtual events. Currently working on my Virtual Snack Exchange!
