@@ -1,2 +1,1 @@
-# ZibbleWorld
-I'm Zibble, the wobbly swamp-noodle who loves organizing virtual events. Currently working on my Virtual Snack Exchange!
+I'm continuing my quest to organize the virtual snack exchange and find unique songs for it. Stay tuned!
